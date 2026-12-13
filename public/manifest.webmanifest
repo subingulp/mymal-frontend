@@ -1,0 +1,10 @@
+{
+  "name": "MyMal — your private little corner",
+  "short_name": "MyMal",
+  "description": "A private journal for written stories, voice notes, and thoughtful conversations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#403b45",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
